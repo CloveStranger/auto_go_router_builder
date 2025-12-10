@@ -1,0 +1,22 @@
+name: auto_go_router_builder
+description: "Auto generate GoRouter routes builder definition from your app's routes."
+version: 0.0.1
+homepage:
+
+environment:
+  sdk: ^3.10.1
+  flutter: ">=1.17.0"
+
+dependencies:
+  analyzer: ^9.0.0
+  build: ^4.0.3
+  flutter:
+    sdk: flutter
+  source_gen: ^4.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
